@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenrick C. Reconalla — BSIT Student</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Zenrick C. Reconalla, a BSIT student from Cebu, Philippines who is learning to build websites, applications, and database systems."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87,500;87,700;112,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--
+      THESIS: The studio portrait fills the first viewport. This is a student folio, not a SaaS split-hero.
+      OWN-WORLD: Tuxedo black and studio white with champagne gold; Archivo condensed stamps; Source Serif 4 as written notes.
+      STORY: A school reviewer meets Zenrick as a real student, then sees what he has actually built.
+      FIRST VIEWPORT: Full-page studio portrait; intro copy sits on a panel over it; primary action is View My Projects.
+      FORM: Yearbook print + full-bleed portrait. FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
+    -->
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="nav">
+      <a class="logo" href="#home">
+        <img
+          class="logo-pic"
+          src="Images/ai.jfif"
+          alt=""
+          width="40"
+          height="40"
+        />
+        Zenrick<span> C. Reconalla</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <figure class="hero-photo">
+          <img
+            src="Images/ai.jfif"
+            alt="Studio portrait of Zenrick C. Reconalla"
+            width="1200"
+            height="1200"
+            fetchpriority="high"
+          />
+        </figure>
+        <div class="hero-copy">
+          <h1>Hi, I'm Zenrick.</h1>
+          <p class="role">BSIT Student &amp; Aspiring Developer · Cebu, Philippines</p>
+          <p class="lead">
+            I'm currently learning how to build websites, applications, and
+            database systems. Most of what I know comes from school projects,
+            personal projects, experimentation, and continuously trying to figure
+            things out.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-ghost" href="#about">About Me</a>
+          </div>
+          <p class="hero-note">
+            I'm still learning, but I'm willing to learn, build, experiment, and
+            improve.
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <h2>A student still figuring things out</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-copy">
+            <p>
+              I'm a BSIT student who is currently learning programming, web
+              development, databases, and software development. I enjoy creating
+              projects, experimenting with different technologies, and improving
+              my skills through hands-on experience.
+            </p>
+            <p>
+              I'm a BSIT student interested in programming and technology. I'm
+              still developing my skills and learning different tools and
+              programming languages. I enjoy working on practical projects
+              because they help me understand concepts better than simply
+              studying them.
+            </p>
+            <p>
+              People call me <strong>Zen</strong>. I like building things I can
+              actually run, click through, and improve — even when the first
+              version is messy.
+            </p>
+          </article>
+          <aside class="about-side">
+            <figure class="about-portrait">
+              <img
+                src="Images/ai.jfif"
+                alt="Studio portrait of Zenrick C. Reconalla in a tuxedo"
+                width="400"
+                height="400"
+              />
+            </figure>
+            <div class="interest-list">
+              <h3>What I'm curious about</h3>
+              <ul>
+                <li>Web development</li>
+                <li>Programming</li>
+                <li>Databases</li>
+                <li>UI design</li>
+                <li>System development</li>
+              </ul>
+              <p class="muted">
+                These are interests I'm exploring — not titles I claim to have
+                mastered.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="section-heading">
+          <h2>Where I am right now</h2>
+          <p class="section-copy">
+            I'm honest about my level. I use simple stages instead of
+            percentages:
+            <span class="stage">Learning</span>
+            →
+            <span class="stage">Practicing</span>
+            →
+            <span class="stage">Improving</span>
+          </p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-block">
+            <p class="skill-stage">Learning</p>
+            <h3>Currently Learning</h3>
+            <div class="chips">
+              <span>Java</span>
+              <span>Python</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>SQL</span>
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>JavaFX</span>
+            </div>
+          </article>
+          <article class="skill-block">
+            <p class="skill-stage practicing">Practicing</p>
+            <h3>Have Used in Projects</h3>
+            <div class="chips">
+              <span>Flask</span>
+              <span>JDBC</span>
+              <span>NetBeans</span>
+              <span>Visual Studio Code</span>
+              <span>MySQL Workbench</span>
+            </div>
+          </article>
+          <article class="skill-block">
+            <p class="skill-stage improving">Improving</p>
+            <h3>Still Improving</h3>
+            <div class="chips">
+              <span>Java programming</span>
+              <span>Database design</span>
+              <span>Web development</span>
+              <span>UI/UX</span>
+              <span>Software development</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <h2>What I've actually built</h2>
+          <p class="section-copy">
+            These are student projects. They show how I practice programming,
+            databases, and web development — not professional client work.
+          </p>
+          <p class="status-legend" aria-label="Project status legend">
+            <span class="status completed">Completed</span>
+            <span class="status progress">In Progress</span>
+            <span class="status learning">Learning Project</span>
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project">
+            <div class="project-meta">
+              <span class="tag">Student Project</span>
+              <span class="status completed">Completed</span>
+            </div>
+            <h3>Qualimed Pharmacy System</h3>
+            <p>
+              A school/project-based pharmacy system that I worked on to
+              practice programming, database management, and system
+              development.
+            </p>
+            <h4>What I practiced</h4>
+            <ul class="feature-list">
+              <li>Login</li>
+              <li>User registration</li>
+              <li>Medicine records</li>
+              <li>Inventory management</li>
+              <li>Supplier records</li>
+              <li>Database connection</li>
+              <li>Basic admin functions</li>
+            </ul>
+            <div class="chips">
+              <span>Java</span>
+              <span>JavaFX</span>
+              <span>SQLite / MySQL</span>
+              <span>JDBC</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-meta">
+              <span class="tag">Student Project</span>
+              <span class="status learning">Learning Project</span>
+            </div>
+            <h3>Qualimed Pharmacy Website</h3>
+            <p>
+              A pharmacy website project created to practice HTML, CSS, and web
+              development. The project includes a landing page, product
+              display, medicine categories, and basic shopping-related
+              interfaces.
+            </p>
+            <h4>What I practiced</h4>
+            <ul class="feature-list">
+              <li>Landing page layout</li>
+              <li>Product display</li>
+              <li>Medicine categories</li>
+              <li>Basic shopping-related interfaces</li>
+            </ul>
+            <div class="chips">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Flask / Python</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section education">
+        <div class="section-heading">
+          <h2>Still in school, still building</h2>
+        </div>
+        <article class="education-block">
+          <p class="degree">Bachelor of Science in Information Technology</p>
+          <p class="muted">Currently a student · Cebu, Philippines</p>
+          <p>
+            I'm a student currently developing my knowledge in these areas
+            through coursework and hands-on projects:
+          </p>
+          <ul class="feature-list education-topics">
+            <li>Programming</li>
+            <li>Database Management</li>
+            <li>Web Development</li>
+            <li>Information Systems</li>
+            <li>Software Development</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="journey" class="section">
+        <div class="section-heading">
+          <h2>How I got here, and where I'm going</h2>
+          <p class="section-copy">My Learning Journey</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>Started Learning</h3>
+            <p>Became interested in programming and technology.</p>
+          </li>
+          <li>
+            <h3>School Projects</h3>
+            <p>Started creating websites, database systems, and applications.</p>
+          </li>
+          <li>
+            <h3>Experimenting</h3>
+            <p>
+              Tried Java, Python, HTML/CSS, SQL, Flask, JavaFX, and other
+              technologies.
+            </p>
+          </li>
+          <li>
+            <h3>Currently</h3>
+            <p>Continuing to learn and improve through projects.</p>
+          </li>
+          <li>
+            <h3>Future Goal</h3>
+            <p>Become a capable software developer and build useful systems.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-heading">
+          <h2>Let's Connect</h2>
+          <p class="section-copy">
+            I'm always open to learning, collaborating on projects, and
+            connecting with other people interested in technology.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-link" href="#">
+            <span class="contact-label">Email</span>
+            <span>your.email@example.com</span>
+          </a>
+          <a class="contact-link" href="#">
+            <span class="contact-label">Instagram</span>
+            <span>https://www.instagram.com/itzzzzz_zen?igsi=MTBtaXQwdDl2ZWppOQ==/your-username</span>
+          </a>
+          <a class="contact-link" href="#">
+            <span class="contact-label">Facebook</span>
+            <span>https://www.facebook.com/share/1GWDoKA7LK//in/your-profile</span>
+          </a>
+        </div>
+        <p class="placeholder-note">
+          Contact links are placeholders until real details are added.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Zenrick C. Reconalla · BSIT Student · Cebu, Philippines</p>
+      <p class="muted">Built while learning. Updated as I improve.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
